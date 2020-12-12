@@ -10,7 +10,7 @@ java -jar pdf-grammar-checker-1.0-jar-with-dependencies.jar Hausarbeit.pdf > out
 `outfile.txt` ist standardmäßig unter Windows 10 mit Windows-1252 codiert.
 Falls gewünscht, kann das Encoding mithilfe von `iconv` geändert werden.
 Dies ist vor allem dann nützlich, falls Kodierungsfehler aufteten sollten.
-Bei mir gab es welche mit Powershell 5.1 - Daher der dringende Rat: bloß nicht verwenden, sondern lieber bash oder cmd!
+Bei mir gab es welche mit Powershell 5.1 (standardmäßig mit Windows 10 mitgeliefert) - Daher der dringende Rat: bloß nicht verwenden, sondern lieber bash oder cmd!
 Neuere Versionen wurden nicht getestet.
 
 ```bash
