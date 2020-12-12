@@ -4,7 +4,7 @@ Für Bash und Cmd und sieht es so aus:
 
 ```bash
 cd target
-java -jar pdf-grammar-checker-1.0-jar-with-dependencies.jar Hausarbeit.pdf > outfile.txt
+java -jar pdf-grammar-checker-1.0-with-dependencies.jar Hausarbeit.pdf > outfile.txt
 ```
 
 `outfile.txt` ist standardmäßig unter Windows 10 mit Windows-1252 codiert.
@@ -14,7 +14,7 @@ Bei mir gab es welche mit Powershell 5.1 (standardmäßig mit Windows 10 mitgeli
 Neuere Versionen wurden nicht getestet.
 
 ```bash
-java -jar pdf-grammar-checker-1.0-SNAPSHOT-jar-with-dependencies.jar Hausarbeit.pdf | iconv -f cp1252 -t utf-8 > outfile.txt
+java -jar pdf-grammar-checker-1.0-with-dependencies.jar Hausarbeit.pdf | iconv -f cp1252 -t utf-8 > outfile.txt
 ```
 
 Sollte `iconv` nicht zur Verfügung stehen, kann das Encoding auch über Python geändert werden. Hierbei muss die Ausgabe vom grammar checker zwischengespeichert werden.
